@@ -39,6 +39,48 @@ FraudLens addresses this problem using a Logistic Regression classification mode
 - Explain model predictions and important risk factors.
 - Provide analytical insights through natural-language questions.
 
+
+## Application Screenshots
+
+### 1. Dashboard Overview
+![FraudLens Overview](screenshots/overview.webp)
+
+### 2. Transaction Records
+![Overview Transaction Records](screenshots/overview-transaction-records.webp)
+
+### 3. Transaction Analysis
+![Transaction Analysis](screenshots/transaction-analysis.webp)
+
+### 4. Transaction Analysis Results
+![Transaction Analysis Results](screenshots/transaction-analysis-result.webp)
+
+### 5. Model Insights
+![Model Insights](screenshots/model-insights.webp)
+
+### 6. Confusion Matrix
+![Confusion Matrix](screenshots/confusion-matrix.webp)
+
+### 7. Manual Transaction Testing
+![Manual Testing](screenshots/manual-testing.webp)
+
+### 8. Manual Testing Results
+![Manual Testing Results](screenshots/manual-testing-result.webp)
+
+### 9. Advanced Testing
+![Advanced Testing](screenshots/advanced-testing.webp)
+
+### 10. Advanced Testing Features
+![Advanced Testing Features](screenshots/advanced-testing-features.webp)
+
+### 11. FraudLens AI Copilot
+![FraudLens Copilot](screenshots/fraudlens-copilot.webp)
+
+### 12. AI Copilot Chat
+![FraudLens Copilot Chat](screenshots/fraudlens-copilot-chat.webp)
+
+### 13. Model Configuration
+![Model Configuration](screenshots/model-configuration.webp)
+
 ## Machine Learning Model
 
 FraudLens uses Logistic Regression for binary classification.
@@ -86,6 +128,7 @@ These metrics describe performance on the available test dataset. The dataset is
 ## Project Structure
 
 ```text
+
 FraudLens/
 │
 ├── app.py
@@ -105,8 +148,16 @@ FraudLens/
 │   ├── data_preprocessing.py
 │   └── train_model.py
 │
+├── screenshots/
+│   ├── overview.webp
+│   ├── transaction-analysis.webp
+│   ├── model-insights.webp
+│   ├── manual-testing.webp
+│   └── fraudlens-copilot.webp
+│
 └── dataset/
     └── transactions.csv
+
 ```
 
 Note: The dataset and environment files are excluded from the GitHub repository.
